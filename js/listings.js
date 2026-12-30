@@ -26,12 +26,13 @@ document.addEventListener("DOMContentLoaded", () => {
   setValue("f-mood", params.get("mood") || "all");
   setValue("f-beds", params.get("beds") || "0");
   setValue("f-sort", params.get("sort") || "featured");
-  tunePrice(false);
+  tunePrice(true);
   if (params.get("priceMax")) {
     const slider = document.getElementById("f-price");
     const wanted = Number(params.get("priceMax"));
     if (!Number.isNaN(wanted)) {
       slider.value = String(Math.min(Number(slider.max), Math.max(Number(slider.min), wanted)));
+      paintPriceLabel();
     }
   }
 
