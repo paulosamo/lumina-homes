@@ -1,10 +1,92 @@
-# Lumina Homes
+<p align="center">
+  <img src="docs/banner.svg" alt="Lumina Homes — homes with colour, light, and a Sunday worth staying for. By Paul Osamo." width="100%">
+</p>
 
-Lumina Living is a static real estate showcase for a small Kenyan desk. Visitors can search sample homes to buy or rent in Nairobi, on the coast, and in Nanyuki, then save, compare, and send a viewing request that stays in the browser.
+<p align="center">
+  <img src="https://img.shields.io/badge/Lumina%20Living-Kenyan%20homes%20desk-6d28d9?style=for-the-badge" alt="Lumina Living">
+  <img src="https://img.shields.io/badge/Stack-HTML%20%C2%B7%20CSS%20%C2%B7%20JavaScript-ff2d95?style=for-the-badge" alt="HTML, CSS, and JavaScript">
+  <img src="https://img.shields.io/badge/Hosted%20on-Vercel-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Hosted on Vercel">
+  <img src="https://img.shields.io/badge/By-Paul%20Osamo-7c5cff?style=for-the-badge" alt="By Paul Osamo">
+</p>
 
-**Live demo:** [https://lumina-homes-beta.vercel.app](https://lumina-homes-beta.vercel.app)
+<p align="center">
+  <a href="https://lumina-homes-beta.vercel.app">
+    <img src="docs/live-demo.svg" alt="Live demo" width="280" height="56">
+  </a>
+</p>
 
-The listings, prices, and people on the site are demonstration content. Forms do not email a real office.
+<p align="center">
+  <a href="https://lumina-homes-beta.vercel.app"><strong>lumina-homes-beta.vercel.app</strong></a>
+  ·
+  <a href="https://paulosamo.vercel.app">Portfolio</a>
+  ·
+  <a href="https://github.com/paulosamo">GitHub</a>
+</p>
+
+<p align="center">
+  Lumina Living is a static real estate showcase for a small Kenyan desk.<br>
+  Search sample homes to buy or rent in Nairobi, on the coast, and in Nanyuki,<br>
+  then save, compare, and send a viewing request that stays in the browser.
+</p>
+
+<p align="center">
+  <em>The listings, prices, and people on the site are demonstration content. Forms do not email a real office.</em>
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/hero-devices.jpg" alt="Lumina Living homepage on desktop in a browser frame, beside the same page on mobile" width="100%">
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/home-scroll.gif" alt="Scrolling the Lumina Living homepage, from the hero search through moods, featured homes, and the three-step guide" width="860">
+</p>
+
+## Features
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <strong>🔎 Search by place</strong><br>
+      Place, offer, type, and town, with shortcuts for Karen, rentals, the coast, and homes under KES 20M.
+    </td>
+    <td align="center" width="33%">
+      <strong>🎨 Five moods</strong><br>
+      Garden, city, ocean, highland, and family — start with the light you want, then the street.
+    </td>
+    <td align="center" width="33%">
+      <strong>🗺️ Neighbourhoods</strong><br>
+      Cards for streets such as Karen, Westlands, Kilimani, Nyali, Diani Beach, and Nanyuki.
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <strong>🏡 Filterable listings</strong><br>
+      Sort, budget slider, active-filter chips, and shareable query strings.
+    </td>
+    <td align="center">
+      <strong>🖼️ Property pages</strong><br>
+      Photo gallery, lightbox, amenities, OpenStreetMap pin, similar homes, and a viewing request form.
+    </td>
+    <td align="center">
+      <strong>🧮 Sample mortgage</strong><br>
+      A teaching calculator on the home page and on sale listings. Kenyan rates move; this is not a bank offer.
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <strong>💜 Save and compare</strong><br>
+      Favourites and up to three homes side by side, stored in <code>localStorage</code>.
+    </td>
+    <td align="center">
+      <strong>🧭 Local guides</strong><br>
+      Agent directory with each guide’s homes and a contact link.
+    </td>
+    <td align="center">
+      <strong>♿ Ready to browse</strong><br>
+      About page, contact form with Nairobi and Nyali office maps, skip link, and keyboard support.
+    </td>
+  </tr>
+</table>
 
 ## Screenshots
 
@@ -22,25 +104,11 @@ Desktop and mobile captures of the live site.
 | --- | --- |
 | ![Amber House property page on desktop](docs/screenshots/property-desktop.jpg) | ![Amber House property page on mobile](docs/screenshots/property-mobile.jpg) |
 
-## Features
-
-- Home search by place, offer, type, and town, with shortcuts for Karen, rentals, the coast, and homes under KES 20M
-- Mood browsing: garden, city, ocean, highland, and family
-- Neighbourhood cards for streets such as Karen, Westlands, Kilimani, Nyali, Diani Beach, and Nanyuki
-- Filterable listings with sort, budget slider, active-filter chips, and shareable query strings
-- Property pages with photo gallery, lightbox, amenities, OpenStreetMap pin, similar homes, and a viewing request form
-- Sample mortgage calculator on the home page and on sale listings
-- Save favourites and compare up to three homes, stored in `localStorage`
-- Agent directory with each guide’s homes and a contact link
-- About page and contact form with Nairobi and Nyali office maps
-- Responsive layout, skip link, and keyboard support for menus, compare, and the photo lightbox
-
 ## Tech stack
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,vercel" alt="HTML, CSS, JavaScript, and Vercel">
+</p>
 
 The site is plain HTML, CSS, and JavaScript. There is no build step, framework, or backend. Photos load from Unsplash, maps from OpenStreetMap, and type from Google Fonts.
 
@@ -67,10 +135,14 @@ lumina-homes/
 │   ├── agents.js           Agent grid
 │   └── contact.js          Contact form and office maps
 └── docs/
+    ├── banner.svg          Profile and README banner
+    ├── social-preview.png  Repository social preview
+    ├── live-demo.svg       Live demo button
     └── screenshots/        Live-site captures used in this README
 ```
 
-## Run locally
+<details>
+<summary><strong>Getting started</strong></summary>
 
 Clone the repository and serve the folder over HTTP. Opening `index.html` as a `file://` URL can block some browser features, so a local server is the reliable option.
 
@@ -90,9 +162,12 @@ npx --yes serve .
 
 No environment variables or install step are required.
 
-## Author
+</details>
 
-**Paul Nyariki**
+---
 
-- Portfolio: [https://paulosamo.github.io](https://paulosamo.github.io)
-- GitHub: [https://github.com/paulosamo](https://github.com/paulosamo)
+<p align="center">
+  Built by <a href="https://paulosamo.vercel.app"><strong>Paul Osamo</strong></a><br>
+  Paul Nyariki · Android &amp; web developer · Kenya<br>
+  <a href="https://github.com/paulosamo">github.com/paulosamo</a>
+</p>
